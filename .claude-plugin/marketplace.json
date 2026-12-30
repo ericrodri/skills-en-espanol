@@ -1,0 +1,17 @@
+{
+  "name": "ia-skills",
+  "owner": {
+    "name": "ia-skills.com",
+    "url": "https://ia-skills.com"
+  },
+  "metadata": {
+    "description": "Skills de IA en español, de ia-skills.com"
+  },
+  "plugins": [
+    {
+      "name": "skills-en-espanol",
+      "source": "./",
+      "description": "20 skills en español para trabajar: contratos, presupuestos, turnos, código, SQL, seguridad, textos y webs."
+    }
+  ]
+}
